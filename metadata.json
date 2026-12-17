@@ -1,0 +1,6 @@
+{
+  "name": "EC BURKINA — Imprimerie & Communication Visuelle",
+  "description": "Imprimerie numérique, imprimerie offset, gadgets publicitaires et fournitures de bureau à Ouagadougou, Burkina Faso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
